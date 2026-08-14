@@ -2,6 +2,6 @@
 
 This page contains technical information, troubleshooting tips, and safety procedures, with focus on the physical model located in STARLab. 
 
-File summary
+[File summary](https://github.com/Ahartry/Vibration-Table-Control-System/wiki/File-Summary)
 Common issues
 Safety considerations
