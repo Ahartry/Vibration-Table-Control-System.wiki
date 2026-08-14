@@ -4,6 +4,8 @@ Assuming the power supply is on, this is most likely an issue with Klipper. Open
 
 If that still doesn't work, restart the computer and confirm once restarted that Klipper has the correct status.
 
+***
+
 ## The logged data isn't changing with time or doesn't make any sense.
 
 This is likely an issue with the physical connection between the accelerometer and the ESP32. Confirm that the connections match the following:
