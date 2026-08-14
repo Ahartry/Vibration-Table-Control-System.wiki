@@ -8,11 +8,11 @@ If that still doesn't work, restart the computer and confirm once restarted that
 
 This is likely an issue with the physical connection between the accelerometer and the ESP32. Confirm that the connections match the following:
 
-White (CS) -> 26
-Yellow (SDO) -> 25
-Green (SCL) -> 33
-Blue (SDA) -> 32
-Red (3V3) -> 3V3
+White (CS) -> 26\
+Yellow (SDO) -> 25\
+Green (SCL) -> 33\
+Blue (SDA) -> 32\
+Red (3V3) -> 3V3\
 Black (GND) -> GND
 
 Make sure these connections are firmly connected in the breadboard and are not in contact with each other
