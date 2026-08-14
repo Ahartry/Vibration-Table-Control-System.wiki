@@ -29,4 +29,4 @@ If the data is noisy, this could be the result of mechanical issues with the dev
 
 ## The table is really difficult/impossible to move manually
 
-First, ensure that stepper motors are unlocked. This is down by going to the Klipper dashboard on `localhost` and either clicking the release stepper button or entering M84 in the Klipper command interface.
+First, ensure that stepper motors are unlocked. This is down by going to the Klipper dashboard on `localhost` and either clicking the release stepper button or entering M84 in the Klipper command interface. If it still is very difficult to move, it is likely a mechanical issue. Try adjusting belt tension and adjusting wheel tightness.
